@@ -13,7 +13,7 @@
     "prettier": "^3.9.8",
     "prettier-plugin-sh": "^0.19.0",
     "secretlint": "^13.1.0",
-    "skills": "^1.7.0",
+    "skills": "^1.13.1",
     "sort-json": "^2.0.1",
     "sort-package-json": "^4.0.0"
   },
